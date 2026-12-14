@@ -1,9 +1,9 @@
 
 const express = require('express');
 
-const usuarioController = require('../controllers/usuarioController');
+const usuarioController = require('../controllers/usuarioController.js');
 
-const verificarToken = require('../middlewares/authMiddleware');
+const verificarToken = require('../middlewares/authMiddleware.js');
 
 const router = express.Router();
 

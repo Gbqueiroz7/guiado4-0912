@@ -3,7 +3,7 @@ require('dotenv').config();
 
 const express = require('express');
 
-const usuarioRoutes = require('./routes/usuarioRoutes');
+const usuarioRoutes = require('./routes/usuarioRoutes.js');
 
 if (!process.env.JWT_SECRET) {
     console.error('Defina JWT_SECRET no arquivo .env');

@@ -1,5 +1,5 @@
 
-const pool = require('../config/database');
+const pool = require('../config/database.js');
 
 // Model: única camada que conversa com o banco de dados
 

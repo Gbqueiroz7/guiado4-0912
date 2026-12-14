@@ -1,7 +1,7 @@
 
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
-const Usuario = require('../models/usuarioModel');
+const Usuario = require('../models/usuarioModel.js');
 
 // Deixa somente os números do CPF
 function limparCpf(cpf) {
